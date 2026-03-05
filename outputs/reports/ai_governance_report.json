@@ -1,0 +1,32 @@
+{
+  "model": "YOLOv5s",
+  "dataset": "BDD100K (sample)",
+  "governance_framework": {
+    "data_minimisation": "Retain bounding box coordinates only; discard raw pixel data post-inference",
+    "purpose_limitation": "Object detection for collision avoidance only; no secondary profiling",
+    "retention_policy": "Safety events: 30 days; routine logs: 24 hours; aggregated stats: 1 year",
+    "transparency": "Model card published; bias audit conducted across weather and lighting conditions",
+    "fairness": "Performance degradation identified in night and foggy conditions \u2014 mitigation required",
+    "regulatory_alignment": [
+      "EU AI Act Annex III",
+      "ISO 26262 ASIL-B",
+      "GDPR Article 25",
+      "UK ICO Privacy by Design"
+    ]
+  },
+  "privacy_by_design_principles": [
+    "Proactive not reactive \u2014 privacy embedded at design stage",
+    "Privacy as default \u2014 minimum data collection unless justified",
+    "Full functionality \u2014 privacy without compromising safety",
+    "End-to-end security \u2014 data encrypted in transit and at rest",
+    "Visibility and transparency \u2014 open to independent audit",
+    "Respect for user privacy \u2014 driver consent for data retention"
+  ],
+  "recommendations": [
+    "Improve night-time detection recall through IR sensor fusion",
+    "Implement federated learning to reduce centralised data exposure",
+    "Deploy explainability layer (GradCAM) for incident review",
+    "Conduct quarterly bias audits across demographic scenarios",
+    "Establish independent AI ethics board for ongoing oversight"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "dataset": "BDD100K (synthetic sample)",
+  "source": "https://bdd-data.berkeley.edu/",
+  "n_images": 200,
+  "categories": [
+    "pedestrian",
+    "rider",
+    "car",
+    "truck",
+    "bus",
+    "train",
+    "motorcycle",
+    "bicycle",
+    "traffic light",
+    "traffic sign"
+  ],
+  "image_size": "1280x720",
+  "format": "YOLO",
+  "note": "This is a synthetic sample generated to demonstrate the YOLOv5 pipeline structure. For full results, download the complete BDD100K dataset from bdd-data.berkeley.edu and replace data/raw/images/ with the real images."
+}

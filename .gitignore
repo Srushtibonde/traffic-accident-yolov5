@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+env/
+.venv/
+
+# Data – large files
+data/raw/images/
+data/raw/labels/
+data/raw/*.zip
+data/processed/*.csv
+
+# Keep placeholders
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Models
+models/*.pt
+models/*.pth
+
+# OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

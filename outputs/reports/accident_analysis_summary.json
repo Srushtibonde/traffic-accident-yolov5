@@ -1,0 +1,9 @@
+{
+  "total_images": 200,
+  "avg_detections": 7.34,
+  "avg_risk_score": 1.72,
+  "pct_high_risk": 24.5,
+  "highest_risk_weather": "foggy",
+  "highest_risk_time": "night",
+  "lowest_detection_weather": "rainy"
+}
